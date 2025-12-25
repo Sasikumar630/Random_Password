@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="Pass_container">
+        <h2> Random Password Generator</h2>
+        <div class="input_container">
+            <div class="input_form">
+                <input type="text" placeholder="Create a Password" readonly class="input"/>
+               <i class="far fa-copy"></i> 
+            </div>
+        </div>
+        <div class="boxes">
+            <div class="box">
+               <ul>
+                <li>Password Length :</li>
+                <li>Includes Symbols  :</li>
+                <li>Includes Numbers :</li>
+                <li>Includes Lowercase Letters :</li>
+                <li>Includes Uppercase Letters :</li>
+               </ul> 
+            </div>
+             <div class="box">
+               <ul>
+                <li><input type="number" min="5" max="20" value="20" class="Length"> </li>
+                <li><input type="checkbox"  checked class="Symbols"> </li> 
+                <li><input type="checkbox"  checked class="number">  </li>
+                <li><input type="checkbox"  checked class="Lowercase">  </li>
+                <li><input type="checkbox"  checked class="Uppercase">  </li>
+                
+               </ul> 
+            </div>
+        </div>
+        <button type="submit" class="btn">Generate</button> 
+    </div>
+    <div class="alert_container"> </div>
+    
+    <script src="script.js"> </script>
+</body>
+</html>
